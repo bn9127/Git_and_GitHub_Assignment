@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do Item Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f9; display: flex; justify-content: center; padding: 40px; }
+    .card { background: #fff; padding: 28px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); width: 440px; }
+    h2 { margin-top: 0; color: #1f2937; }
+    label { display: block; margin-top: 12px; font-weight: bold; color: #374151; }
+    input, textarea { width: 100%; padding: 9px; margin-top: 5px; border: 1px solid #d1d5db; border-radius: 6px; box-sizing: border-box; }
+    button { margin-top: 18px; width: 100%; padding: 10px; background: #059669; color: #fff; border: none; border-radius: 6px; font-size: 15px; cursor: pointer; }
+    button:hover { background: #047857; }
+    .nav { margin-top: 14px; text-align: center; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Add To-Do Item</h2>
+    <form method="POST" action="/submittodoitem">
+      <label for="itemId">Item ID</label>
+      <input type="text" id="itemId" name="itemId" placeholder="e.g., TODO-101" required />
+
+      <label for="itemUuid">Item UUID</label>
+      <input type="text" id="itemUuid" name="itemUuid" placeholder="e.g., 550e8400-e29b-41d4-a716-446655440000" required />
+
+      <label for="itemHash">Item Hash</label>
+      <input type="text" id="itemHash" name="itemHash" placeholder="e.g., 9f86d081884c7d659a2feaa0c55ad015" required />
+
+      <label for="itemName">Item Name</label>
+      <input type="text" id="itemName" name="itemName" placeholder="Configure Git SSH Keys" required />
+
+      <label for="itemDescription">Item Description</label>
+      <textarea id="itemDescription" name="itemDescription" rows="3" placeholder="Generate ed25519 key pair and link to GitHub" required></textarea>
+
+      <button type="submit">Submit To-Do Item</button>
+    </form>
+    <div class="nav"><a href="/">&larr; Back to Home Form</a></div>
+  </div>
+</body>
+</html>

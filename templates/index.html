@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flask & MongoDB Submission Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f9; display: flex; justify-content: center; padding: 40px; }
+    .card { background: #fff; padding: 28px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); width: 420px; }
+    h2 { margin-top: 0; color: #1f2937; }
+    label { display: block; margin-top: 12px; font-weight: bold; color: #374151; }
+    input { width: 100%; padding: 9px; margin-top: 5px; border: 1px solid #d1d5db; border-radius: 6px; box-sizing: border-box; }
+    button { margin-top: 18px; width: 100%; padding: 10px; background: #2563eb; color: #fff; border: none; border-radius: 6px; font-size: 15px; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    .error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 6px; margin-bottom: 12px; border: 1px solid #fca5a5; }
+    .nav { margin-top: 14px; text-align: center; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>User Registration</h2>
+    {% if error %}
+      <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="POST" action="/">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" value="{{ form_data.get('name', '') }}" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" value="{{ form_data.get('email', '') }}" required />
+
+      <label for="role">Role</label>
+      <input type="text" id="role" name="role" value="{{ form_data.get('role', '') }}" placeholder="e.g., DevOps Engineer" />
+
+      <button type="submit">Submit Data</button>
+    </form>
+    <div class="nav"><a href="/todo">Go to To-Do Item Form &rarr;</a></div>
+  </div>
+</body>
+</html>

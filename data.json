@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Bharat Nage",
+    "role": "Senior DevOps Engineer",
+    "branch": "bn9127_new",
+    "skills": ["Python", "Flask", "MongoDB Atlas", "Git", "GitHub"]
+  },
+  {
+    "id": 2,
+    "name": "DevOps Intern",
+    "role": "Cloud Engineer",
+    "branch": "bn9127_new",
+    "skills": ["Linux", "Bash", "SSH", "Git Rebase"]
+  }
+]
